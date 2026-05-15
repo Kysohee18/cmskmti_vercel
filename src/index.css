@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@100..900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    --shadow-s:
+        inset 0 1px 2px #ffffff10,
+        0 1px 2px #00000015,
+        0 2px 4px #00000005;
+
+    --shadow-m:
+        inset 0 1px 2px #ffffff30,
+        0 2px 4px #00000015,
+        0 4px 8px #00000005;
+
+    --shadow-l:
+        inset 0 1px 2px #ffffff50,
+        0 4px 6px #00000015,
+        0 6px 10px #00000005;
+
+    --shadow-xl:
+        inset 0 1px 2px #ffffff70,
+        0 8px 12px #00000015,
+        0 12px 20px #00000005;
+
+    --shadow-2xl:
+        inset 0 1px 2px #ffffff90,
+        0 16px 24px #00000015,
+        0 24px 40px #00000005;
+
+    --inset-shadow-s:
+        inset 0 1px 2px #ffffff10,
+        inset 0 1px 2px #00000015,
+        inset 0 2px 4px #00000005;
+
+    --inset-shadow-m:
+        inset 0 1px 2px #ffffff30,
+        inset 0 2px 4px #00000015,
+        inset 0 4px 8px #00000005;
+
+    --inset-shadow-l:
+        inset 0 1px 2px #ffffff50,
+        inset 0 4px 6px #00000015,
+        inset 0 6px 10px #00000005;
+
+    --inset-shadow-xl:
+        inset 0 1px 2px #ffffff70,
+        inset 0 8px 12px #00000015,
+        inset 0 12px 20px #00000005;
+
+    --inset-shadow-2xl:
+        inset 0 1px 2px #ffffff90,
+        inset 0 16px 24px #00000015,
+        inset 0 24px 40px #00000005;
+}
+
+@layer utilities {
+    .depth-s { box-shadow: var(--shadow-s); }
+    .depth-m { box-shadow: var(--shadow-m); }
+    .depth-l { box-shadow: var(--shadow-l); }
+    .depth-xl { box-shadow: var(--shadow-xl); }
+    .depth-2xl { box-shadow: var(--shadow-2xl); }
+    .inset-depth-s { box-shadow: var(--inset-shadow-s); }
+    .inset-depth-m { box-shadow: var(--inset-shadow-m); }
+    .inset-depth-l { box-shadow: var(--inset-shadow-l); }
+    .inset-depth-xl { box-shadow: var(--inset-shadow-xl); }
+    .inset-depth-2xl { box-shadow: var(--inset-shadow-2xl); }
+
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .animate-fade-in {
+        animation: fadeIn 0.6s ease-out forwards;
+    }
+}
+
+::placeholder {
+    color: #525252;
+}
